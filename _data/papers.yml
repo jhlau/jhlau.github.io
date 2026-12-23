@@ -1,14 +1,56 @@
 papers:
   - layout: paper
+    author: "T. Shi, C. Xiang, Q. Xu, and J.H. Lau"
+    title: "OLMo-Detect: A Multi-Stage, Confounder-Controlled Benchmark for Membership Inference on Large Language Models"
+    year: "to appear"
+    paper-type: inproceedings
+    booktitle: "International Conference on Learning Representations"
+    address: "San Francisco, USA"
+    venue: conference
+    docurl: "https://openreview.net/forum?id=YD3P9EI37h"
+    codeurl: "https://github.com/LuckyDaydreamer/OLMo-Detect"
+  - layout: paper
     author: "R. Gao, Y. Dai, H. Guan, S. Gao, W. Wu, Y. Shen, and J.H. Lau"
     title: "Personalization Matters: Long-Horizon Conversation Agent with User-Centric Information in Online Shopping Interactions"
-    year: "to appear"
+    year: 2026
     paper-type: inproceedings
     booktitle: "Proceedings of the 15th International Joint Conference on Natural Language Processing and the 5th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (AACL-IJCNLP)"
     address: "Hengqin, China"
     venue: conference
-    docurl: "https://arxiv.org/abs/2610.11375"
+    docurl: "https://aclanthology.org/2026.findings-aacl.199/"
     codeurl: "https://github.com/RenaGao/Multimodel_RAG_Indexing"
+    pages: 3934&mdash;3978
+  - layout: paper
+    author: "A. Shetty, Q. Xu, O. Ohrimenko, and J.H. Lau"
+    title: "Who Wrote the Book? Detecting and Attributing LLM Ghostwriters"
+    year: 2026
+    paper-type: inproceedings
+    booktitle: "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026)"
+    address: "Budapest, Hungary"
+    venue: conference
+    docurl: "https://aclanthology.org/2026.emnlp-main.2525/"
+    codeurl: "https://github.com/anudeex/TRACE"
+    pages: 57419&mdash;57447
+  - layout: paper
+    author: "S. Wang, L. Cowley, E. Hovy, and J.H. Lau"
+    title: "AutoLexSteer: Automatic Contrast Construction for Lexical Activation Steering"
+    year: 2026
+    paper-type: inproceedings
+    booktitle: "Findings of the Association for Computational Linguistics: EMNLP 2026"
+    address: "Budapest, Hungary"
+    venue: conference
+    docurl: "https://aclanthology.org/2026.findings-emnlp.2202/"
+    codeurl: "https://github.com/ShuheWang1998/autolexsteer"
+    pages: 47149&mdash;47174
+  - layout: paper
+    author: "P.Q. Le, K. Kurniawan, and J.H. Lau"
+    title: "Enhancing Assessment of Self-Consistency in LLM Explanations using Perturbation Strength"
+    year: 2026
+    paper-type: inproceedings
+    booktitle: "Proceedings of the 24th Annual Workshop of the Australasian Language Technology Association (ALTA 2026)"
+    address: "Melbourne, Australia"
+    venue: workshop
+    docurl: "https://arxiv.org/abs/2609.30849"
   - layout: paper
     author: "H. Jang, N. Ilinykh, S. Loaiciga, J.H. Lau, and S. Lappin"
     title: "Predicting Sentence Acceptability Judgments in Multimodal Contexts"
@@ -20,24 +62,6 @@ papers:
     docurl: "https://aclanthology.org/2026.cmcl-1.3/"
     codeurl: "https://github.com/GU-CLASP/multimodal-sentence-acceptability"    
     pages: 25&mdash;34
-  - layout: paper
-    author: "A. Shetty, Q. Xu, O. Ohrimenko, and J.H. Lau"
-    title: "Who Wrote the Book? Detecting and Attributing LLM Ghostwriters"
-    year: "to appear"
-    paper-type: inproceedings
-    booktitle: "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026)"
-    address: "Budapest, Hungary"
-    venue: conference
-    docurl: "https://arxiv.org/abs/2603.28054"
-    codeurl: "https://github.com/anudeex/TRACE"
-  - layout: paper
-    author: "S. Wang, L. Cowley, E. Hovy, and J.H. Lau"
-    title: "AutoLexSteer: Automatic Contrast Construction for Lexical Activation Steering"
-    year: "to appear"
-    paper-type: inproceedings
-    booktitle: "Findings of the Association for Computational Linguistics: EMNLP 2026"
-    address: "Budapest, Hungary"
-    venue: conference
   - layout: paper
     author: "Y. Jiang, A. Keleg, R. Diandaru, J.H. Lau, L. Frermann, B. Fang, and F. Koto"
     title: "Controlling Distributional Bias in Multi-Round LLM Generation via KL-Optimized Fine-Tuning"
